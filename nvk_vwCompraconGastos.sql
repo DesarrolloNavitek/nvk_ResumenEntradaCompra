@@ -44,7 +44,7 @@ LEFT JOIN Prov p ON p.Proveedor=c.Proveedor
 LEFT JOIN Art a ON a.Articulo = cd.Articulo
 WHERE mt.Clave IN ('COMS.OI','COMS.EI')
   AND SubClave IN ('COMS.IMPNA','COMS.EIMPNA')
-  AND c.Estatus ='SINAFECTAR' --('CONCLUIDO','PENDIENTE')
+  --AND c.Estatus ='SINAFECTAR' --('CONCLUIDO','PENDIENTE')
 UNION
 ALL
 SELECT c.id
@@ -81,8 +81,9 @@ SELECT c.id
  LEFT JOIN Prov	p ON p.Proveedor=cgp.Acreedor
 WHERE mt.Clave IN ('COMS.OI','COMS.EI')
   AND SubClave IN ('COMS.IMPNA','COMS.EIMPNA')
-  AND c.Estatus ='SINAFECTAR' --('CONCLUIDO','PENDIENTE')
+  --AND c.Estatus ='SINAFECTAR' --('CONCLUIDO','PENDIENTE')
   AND cgp.ID IS NOT NULL
 --ORDER BY C.ID
 GO
+
 
