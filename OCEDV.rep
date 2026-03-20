@@ -22,7 +22,7 @@ Parametros=S
 Columnas=1
 OtroOrden=S
 PosicionInicialAltura=508
-PosicionInicialAncho=1946
+PosicionInicialAncho=857
 PosicionInicialIzquierda=45
 PosicionInicialArriba=75
 BarraHerramientas=S
@@ -41,7 +41,7 @@ ListaCampos=
 ListaExpresiones=
 Filtros=S
 TieneFiltroAbierto=S
-PosicionInicialAlturaCliente=1011
+PosicionInicialAlturaCliente=710
 PreliminarColores=S
 
 ContarPaginas=S
@@ -4298,9 +4298,56 @@ NombreDesplegar=Resumen &Gastos
 EnBarraHerramientas=S
 TipoAccion=Reportes Pantalla
 ClaveAccion=nvk_ResumenEntradaCompra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Activo=S
 Visible=S
-
 
 
 

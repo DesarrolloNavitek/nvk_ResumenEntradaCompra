@@ -346,8 +346,8 @@ ClaveBDE=Referencia
 [Formato]
 ListaLineas=Encabezado<BR>Encabezado<BR>Encabezado<BR>Encabezado<BR>Encabezado<BR>Encabezado<BR>Encabezado<BR>Detalle<BR>Inicio: Gasto<BR>Inicio: Gasto<BR>Inicio: Gasto<BR>Inicio: Gasto<BR>Detalle<BR>Fin: Gasto<BR>Fin: Gasto<BR>Pie
 
-VentanaIzquierda=381
-VentanaArriba=158
+VentanaIzquierda=360
+VentanaArriba=149
 VentanaAltura=747
 VentanaAncho=1277
 PanelArriba=120
@@ -497,7 +497,7 @@ Expresion=LOGO_NAVITEK.bmp
 [B2]
 Celda=B2
 Alineacion=Centrado
-AnchoEnCm=14
+AnchoEnCm=14.21
 AnchoTexto=75
 EstiloMarco=-1
 EstiloArriba=-1
@@ -979,7 +979,7 @@ Visible=
 [B4]
 Celda=B4
 Alineacion=Izquierda
-AnchoEnCm=0.26
+AnchoEnCm=0.39
 AnchoTexto=2
 FondoColor=Blanco
 AVertical=Centrado
@@ -1055,7 +1055,7 @@ AnchoEnCm=6.21
 ExpresionMultiple=S
 AnchoTexto=33
 Marco=S
-EstiloMarco=-1
+EstiloMarco=3
 EstiloArriba=-1
 EstiloAbajo=-1
 EstiloIzquierdo=-1
@@ -1189,7 +1189,7 @@ Fuente={Arial, 8, Negro, []}
 AVertical=Centrado
 
 Grupo=Gasto
-Objetos=15
+Objetos=8
 EstiloArriba=-1
 EstiloAbajo=-1
 EstiloIzquierdo=-1
@@ -1216,7 +1216,7 @@ EstiloDerecho=-1
 FondoEstilo=-1
 [Linea13]
 Clave=Detalle
-Objetos=15
+Objetos=8
 Seccion=Detalle
 AltoEnCm=0.4
 Renglones=1
@@ -1291,8 +1291,8 @@ FondoEstilo=-1
 [B13]
 Celda=B13
 Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
+AnchoEnCm=5
+AnchoTexto=20
 FondoColor=Blanco
 AVertical=Centrado
 TipoImagen=Estirada
@@ -1301,7 +1301,7 @@ CBMostrarCodigo=S
 CBDigitoVerificador=S
 CBTipo=UPC A
 CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
+Fuente={Arial Narrow, 7, Negro, []}
 TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
@@ -1317,6 +1317,7 @@ EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
 
+Expresion=AcreedorGasto+<T> <T>+Nombre
 [A11]
 Celda=A11
 Alineacion=Centrado
@@ -1339,9 +1340,9 @@ TablaAnchoTotales=(Auto)
 Expresion=<T>Concepto<T>
 
 
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=3
+EstiloArriba=-1
+EstiloAbajo=-1
+EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
 BordeArriba=S
@@ -1429,13 +1430,13 @@ Visible=Gasto=1
 [B11]
 Celda=B11
 Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
+AnchoEnCm=5
+AnchoTexto=20
 BordeArriba=S
 BordeAbajo=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
@@ -1447,12 +1448,13 @@ CBMostrarCodigo=S
 CBDigitoVerificador=S
 CBTipo=UPC A
 CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
+Fuente={Arial Narrow, 8, Negro, [Negritas]}
 TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
 
+Expresion=<T>A. Gasto<T>
 [C11]
 Celda=C11
 Alineacion=Izquierda
@@ -1461,8 +1463,8 @@ AnchoTexto=16
 BordeArriba=S
 BordeAbajo=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
@@ -1479,18 +1481,18 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
-Expresion=<T>A. Gasto<T>
+Expresion=<T>Imp G<T>
 
 [D11]
 Celda=D11
-Alineacion=Izquierda
-AnchoEnCm=0.26
+Alineacion=Centrado
+AnchoEnCm=2
 AnchoTexto=16
 BordeArriba=S
 BordeAbajo=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
@@ -1502,132 +1504,23 @@ CBMostrarCodigo=S
 CBDigitoVerificador=S
 CBTipo=UPC A
 CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
+Fuente={Arial Narrow, 8, Negro, [Negritas]}
 TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
 
+Expresion=<T>Impuesto G<T>
 [E11]
 Celda=E11
-Alineacion=Izquierda
-AnchoEnCm=2
-AnchoTexto=16
+Alineacion=Centrado
+AnchoEnCm=1.26
+AnchoTexto=7
 BordeArriba=S
 BordeAbajo=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial Narrow, 8, Negro, [Negritas]}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-Expresion=<T>Importe Gasto<T>
-
-[F11]
-Celda=F11
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[G11]
-Celda=G11
-Alineacion=Izquierda
-AnchoEnCm=2
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial Narrow, 8, Negro, [Negritas]}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-Expresion=<T>Impuesto Gasto<T>
-
-[H11]
-Celda=H11
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[I11]
-Celda=I11
-Alineacion=Izquierda
-AnchoEnCm=2
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
@@ -1646,43 +1539,16 @@ TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
 Expresion=<T>Moneda<T>
 
-[J11]
-Celda=J11
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[K11]
-Celda=K11
-Alineacion=Izquierda
+[F11]
+Celda=F11
+Alineacion=Centrado
 AnchoEnCm=2
 AnchoTexto=16
 BordeArriba=S
 BordeAbajo=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
@@ -1699,45 +1565,18 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
-Expresion=<T>Tipo Cambio<T>
 
-[L11]
-Celda=L11
-Alineacion=Izquierda
-AnchoEnCm=0.26
+Expresion=<T>T.C.<T>
+[G11]
+Celda=G11
+Alineacion=Centrado
+AnchoEnCm=1.5
 AnchoTexto=16
 BordeArriba=S
 BordeAbajo=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[M11]
-Celda=M11
-Alineacion=Izquierda
-AnchoEnCm=2
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
 EstiloDerecho=-1
 FondoEstilo=-1
@@ -1756,46 +1595,18 @@ TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
 Expresion=<T>Prorrateo<T>
 
-[N11]
-Celda=N11
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-BordeArriba=S
-BordeAbajo=S
-EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[O11]
-Celda=O11
-Alineacion=Derecha
+[H11]
+Celda=H11
+Alineacion=Centrado
 AnchoEnCm=2.5
 AnchoTexto=16
 BordeArriba=S
 BordeAbajo=S
-BordeDerecho=S
 EstiloMarco=-1
-EstiloArriba=3
-EstiloAbajo=3
+EstiloArriba=-1
+EstiloAbajo=-1
 EstiloIzquierdo=-1
-EstiloDerecho=3
+EstiloDerecho=-1
 FondoEstilo=-1
 FondoColor=Blanco
 AVertical=Centrado
@@ -1810,7 +1621,15 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
+
+BordeDerecho=S
 Expresion=<T>Fecha Gasto<T>
+
+
+
+
+
+
 
 [C13]
 Celda=C13
@@ -1836,89 +1655,12 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
-Expresion=AcreedorGasto
-
-[D13]
-Celda=D13
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[E13]
-Celda=E13
-Alineacion=Izquierda
-FormatoValidacion=(Monetario)
-AnchoEnCm=2
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial Narrow, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
 Expresion=ImporteGasto
 
-[F13]
-Celda=F13
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[G13]
-Celda=G13
-Alineacion=Izquierda
 FormatoValidacion=(Monetario)
+[D13]
+Celda=D13
+Alineacion=Centrado
 AnchoEnCm=2
 AnchoTexto=16
 EstiloMarco=-1
@@ -1940,37 +1682,14 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
+
+FormatoValidacion=(Monetario)
 Expresion=ImpuestoGasto
-
-[H13]
-Celda=H13
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[I13]
-Celda=I13
-Alineacion=Derecha
-AnchoEnCm=2
+[E13]
+Celda=E13
+Alineacion=Centrado
+FormatoValidacion=
+AnchoEnCm=1.26
 AnchoTexto=16
 EstiloMarco=-1
 EstiloArriba=-1
@@ -1993,35 +1712,9 @@ TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
 Expresion=MonedaGasto
 
-[J13]
-Celda=J13
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[K13]
-Celda=K13
-Alineacion=Izquierda
-FormatoValidacion=(Monetario)
+[F13]
+Celda=F13
+Alineacion=Centrado
 AnchoEnCm=2
 AnchoTexto=16
 EstiloMarco=-1
@@ -2043,37 +1736,14 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
+
+FormatoValidacion=(Monetario)
 Expresion=TCGasto
-
-[L13]
-Celda=L13
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[M13]
-Celda=M13
-Alineacion=Izquierda
-AnchoEnCm=2
+[G13]
+Celda=G13
+Alineacion=Centrado
+FormatoValidacion=
+AnchoEnCm=1.5
 AnchoTexto=16
 EstiloMarco=-1
 EstiloArriba=-1
@@ -2096,34 +1766,9 @@ TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
 Expresion=Prorrateo
 
-[N13]
-Celda=N13
-Alineacion=Izquierda
-AnchoEnCm=0.26
-AnchoTexto=16
-EstiloMarco=-1
-EstiloArriba=-1
-EstiloAbajo=-1
-EstiloIzquierdo=-1
-EstiloDerecho=-1
-FondoEstilo=-1
-FondoColor=Blanco
-AVertical=Centrado
-TipoImagen=Estirada
-CBAncho=12
-CBMostrarCodigo=S
-CBDigitoVerificador=S
-CBTipo=UPC A
-CBTipoQR=Auto
-Fuente={Arial, 8, Negro, []}
-TablaAncho=(Auto)
-TablaAnchoCeldas=(Auto)
-TablaAnchoTituloRenglon=(Auto)
-TablaAnchoTotales=(Auto)
-
-[O13]
-Celda=O13
-Alineacion=Derecha
+[H13]
+Celda=H13
+Alineacion=Centrado
 AnchoEnCm=2.5
 AnchoTexto=16
 EstiloMarco=-1
@@ -2145,7 +1790,14 @@ TablaAncho=(Auto)
 TablaAnchoCeldas=(Auto)
 TablaAnchoTituloRenglon=(Auto)
 TablaAnchoTotales=(Auto)
+
 Expresion=FechaGasto
+
+
+
+
+
+
 
 [A15]
 Celda=A15
@@ -4391,6 +4043,62 @@ TotalGasto=Estatus
 Estatus=Direccion
 Direccion=Telefono
 Telefono=(Fin)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
